@@ -11,3 +11,7 @@ working title existed at all. The tool's public name is now settled:
 NAME-SCAN-ROUND3-SOUND-2026-12-11.md). The directory still carries the
 working-title name `coder/`; renaming the directory is a build-phase step
 and is pending. Git history is not rewritten.
+
+Status (2026-12-17): reserved-name shell. This repository holds the name
+pending first real content. Licence: MIT (see LICENSE), per Registrar
+ruling T-209, 2026-12-17.
